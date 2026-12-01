@@ -3,7 +3,7 @@ title: "ハイブリッド形式の国際学会･シンポジウム: 双方向�
 emoji: "🎛️"
 type: "idea" # tech: 技術記事 / idea: アイデア
 topics: ["研究", "学会", "カンファレンス", "イベント", "イベント運営"]
-published: false
+published: true
 ---
 
 # はじめに
